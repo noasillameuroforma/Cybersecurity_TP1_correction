@@ -1,0 +1,4 @@
+# Optionnel pour Apache — redirige tout vers index.php
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.php [QSA,L]
